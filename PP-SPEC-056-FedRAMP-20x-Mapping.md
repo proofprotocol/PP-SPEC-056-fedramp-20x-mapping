@@ -110,7 +110,7 @@ The relationship is intentionally asymmetric:
 
 > **FedRAMP 20x supplies Key Security Indicator and certification-rule context. Proof Protocol supplies the evidence model for independently examining whether the behavior a KSI describes actually occurred and produced the claimed outcome.**
 
-No affiliation, endorsement, certification, or sponsorship by GSA or the FedRAMP program is implied. Craig Thomas Ellrod. is not a FedRAMP recognized assessor, and this specification is not a FedRAMP document.
+No affiliation, endorsement, certification, or sponsorship by GSA or the FedRAMP program is implied. Craig Thomas Ellrod is not a FedRAMP recognized assessor, and this specification is not a FedRAMP document.
 
 ## 10. Source Framework, Attribution, and License
 

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
 | License | Apache License 2.0 |
 | Maps to | FedRAMP 20x under the FedRAMP Consolidated Rules for 2026 (CR26), including Key Security Indicators (KSIs) |
@@ -104,13 +104,13 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 
 > **FedRAMP 20x supplies Key Security Indicator and certification-rule context. Proof Protocol supplies the evidence model for independently examining whether the behavior a KSI describes actually occurred and produced the claimed outcome.**
 
-No affiliation, endorsement, certification, or sponsorship by GSA or the FedRAMP program is implied. Nebulonium, Inc. is not a FedRAMP recognized assessor, and this specification is not a FedRAMP document.
+No affiliation, endorsement, certification, or sponsorship by GSA or the FedRAMP program is implied. Craig Thomas Ellrod is not a FedRAMP recognized assessor, and this specification is not a FedRAMP document.
 
 ## 10. Source Framework, Attribution, and License
 

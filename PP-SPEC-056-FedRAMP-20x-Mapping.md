@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | FedRAMP 20x under the FedRAMP Consolidated Rules for 2026 (CR26), including Key Security Indicators (KSIs) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -98,7 +98,7 @@ External frameworks can identify **what to test or examine**. Proof Protocol ind
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use FedRAMP 20x, another recognized framework, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -120,7 +120,7 @@ The fedramp.gov pages and FedRAMP GitHub repositories reviewed for this draft do
 
 The FedRAMP name and logo are restricted. The fedramp.gov disclaimers page (https://www.fedramp.gov/disclaimers) states that they are GSA property and "may not be used without GSA's express, written permission." The FedRAMP Branding Guidance (https://www.fedramp.gov/resources/documents/FedRAMP_Branding_Guidance.pdf) further restricts use of the name and logo, including any use implying government endorsement and use in company, product, service, or domain names. This specification uses the FedRAMP name only to identify the external program being referenced. It does not use the FedRAMP logo, does not claim FedRAMP Certification or authorization for any product, and does not imply government endorsement.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
@@ -140,4 +140,4 @@ This mapping is versioned independently of FedRAMP 20x. Material upstream change
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
